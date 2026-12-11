@@ -1,7 +1,7 @@
 # rshid_win
 
-A Rust USB HID library for Windows — a Rust port of
-[`gohid_win`](https://github.com/sekzerd/gohid_win).
+A Rust USB HID library for Windows, [rshid_win](https://crates.io/crates/rshid_win)
+
 
 ## How it works
 
