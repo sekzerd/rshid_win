@@ -1,6 +1,6 @@
 # rshid_win
 
-A Rust USB HID library for Windows, [rshid_win](https://crates.io/crates/rshid_win)
+A Rust USB HID library for Windows [rshid_win](https://crates.io/crates/rshid_win)
 
 
 ## How it works
